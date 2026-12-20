@@ -1,0 +1,16 @@
+:root{--g:#2b7a4b;--gs:#e1f1e6;--l:#d3dbd5;--m:#5d6b73}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;background:#f1f4f0;color:#1d2a31}
+header{padding:12px 20px;background:#fff;border-bottom:1px solid var(--l);display:flex;gap:16px;flex-wrap:wrap}header span{color:var(--m)}
+main{max-width:560px;margin:0 auto;padding:16px}
+.card{background:#fff;border:1px solid var(--l);border-radius:10px;padding:16px;margin-bottom:14px}
+h2{margin:0 0 6px;font-size:20px}.how{background:var(--gs);padding:10px 12px;border-radius:8px;margin:10px 0}
+.why{color:var(--m);font-size:14px}small{display:block;color:var(--m);margin-top:8px}
+button{font:inherit;padding:8px 14px;border:1px solid #b9c3ca;background:#e8ecef;border-radius:8px;cursor:pointer}
+button.p{background:var(--g);border-color:var(--g);color:#fff;font-weight:600}button:disabled{opacity:.45;cursor:default}
+.bar{height:8px;background:var(--l);border-radius:4px;overflow:hidden}#fill{height:100%;width:0;background:var(--g);transition:width .3s}
+#count{font-size:13px;color:var(--m);margin:4px 0 12px}
+.see{margin:12px 0}.see b{display:block;margin-bottom:4px}label{display:flex;gap:8px;padding:6px 0;cursor:pointer}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--g)}
+.row{display:flex;gap:8px;margin-top:12px}.hint{font-size:14px;color:#8a5a00;min-height:20px}
+input#url{width:100%;margin:6px 0;padding:6px}pre{background:#f1f4f0;padding:8px;border-radius:6px;white-space:pre-wrap}
+.done{text-align:center}.done h2{color:var(--g)}

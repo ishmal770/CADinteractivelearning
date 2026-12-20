@@ -1,0 +1,6 @@
+{ "manifest_version": 3, "name": "Grassroots for Onshape", "version": "0.1.0",
+  "description": "Guided CAD lessons injected into Onshape.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://*.onshape.com/*"],
+  "content_scripts": [{ "matches": ["https://*.onshape.com/*"],
+    "js": ["lessons.js", "content.js"], "run_at": "document_idle" }] }

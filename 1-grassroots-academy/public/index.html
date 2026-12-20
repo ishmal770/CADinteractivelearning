@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Grassroots Academy</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header><b>Grassroots Academy</b><span id="lt"></span></header>
+<main>
+ <section class="card setup"><button class="p" id="open">Open Onshape on the right</button>
+  <small>Put this page on the left half of your screen. Tip: Windows key + ← / → snaps a window, on Mac drag it to the screen edge.</small></section>
+ <div class="bar"><div id="fill"></div></div><div id="count"></div>
+ <section class="card" id="step"></section>
+ <details class="card"><summary>Optional: verify with the Onshape API</summary>
+  <p>Needs API keys in <code>.env</code>. Paste your document URL, then check.</p>
+  <input id="url" placeholder="https://cad.onshape.com/documents/…/w/…/e/…"><button id="verify">Verify in Onshape</button>
+  <pre id="out"></pre></details>
+</main><script src="app.js"></script></body></html>
